@@ -1,0 +1,68 @@
+[
+  {
+    "question": "Python에서 화면에 글자를 출력할 때 사용하는 함수는?",
+    "options": [
+      "input()",
+      "print()",
+      "len()",
+      "type()"
+    ],
+    "answer": 1,
+    "explanation": "print()는 값을 화면에 출력하는 함수입니다."
+  },
+  {
+    "question": "리스트를 만드는 기호는 무엇일까요?",
+    "options": [
+      "{}",
+      "()",
+      "[]",
+      "<>"
+    ],
+    "answer": 2,
+    "explanation": "파이썬 리스트는 대괄호 []로 만듭니다."
+  },
+  {
+    "question": "조건에 따라 코드를 실행할 때 사용하는 키워드는?",
+    "options": [
+      "for",
+      "if",
+      "def",
+      "import"
+    ],
+    "answer": 1,
+    "explanation": "if는 조건문을 작성할 때 사용합니다."
+  },
+  {
+    "question": "1+1=?",
+    "options": [
+      "1",
+      "2",
+      "3",
+      "4"
+    ],
+    "answer": 1,
+    "explanation": "1+1=2 이다."
+  },
+  {
+    "question": "다음 중 액체인 것은?",
+    "options": [
+      "나무",
+      "공기",
+      "물",
+      "돌"
+    ],
+    "answer": 2,
+    "explanation": "나무, 돌은 고체 / 물은 액체 / 공기는 기체"
+  },
+  {
+    "question": "다음 중 3대 영양소가 아닌 것은?",
+    "options": [
+      "탄수화물",
+      "비타민",
+      "단백질",
+      "지방"
+    ],
+    "answer": 1,
+    "explanation": "탄수화물, 단백질, 지방은 3대 영양소(열량 영양소)이다. 비타민은 열량이 없는 부영양소(조절 영양소)이다."
+  }
+]
